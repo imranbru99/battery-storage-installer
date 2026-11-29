@@ -5,21 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', config('brand.name'))</title>
-    <meta name="description" content="@yield('meta_description', 'Bastion Standby Power installs whole-home standby generators across Columbus, OH—automatic backup for ice storms, outages, and blackout-ready living.')">
+    <meta name="description" content="@yield('meta_description', 'Stormvault Energy Co. installs whole-home battery storage across Tampa Bay—silent backup, solar pairing, and storm-ready commissioning.')">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #163A4A;
-            --primary-dark: #0E2833;
-            --accent: #F0B429;
-            --ink: #0D1B22;
-            --mist: #E6EEF2;
-            --copper: #C26B3A;
-            --cream: #F2F6F8;
-            --font-display: "Space Grotesk", sans-serif;
-            --font-body: "Figtree", sans-serif;
+            --primary: #0F2C3A;
+            --primary-dark: #0A1F2A;
+            --accent: #3DDC97;
+            --ink: #0A1620;
+            --mist: #E3F0F4;
+            --copper: #2BB0ED;
+            --cream: #F4F7FB;
+            --font-display: "Syne", sans-serif;
+            --font-body: "Outfit", sans-serif;
         }
         * { box-sizing: border-box; }
         html { scroll-behavior: smooth; }
@@ -28,8 +28,8 @@
             font-family: var(--font-body);
             color: var(--ink);
             background:
-                radial-gradient(ellipse at 10% 0%, rgba(240,180,41,.08), transparent 40%),
-                linear-gradient(180deg, #EAF1F4 0%, var(--cream) 35%, #F7FAFB 100%);
+                radial-gradient(ellipse at 10% 0%, rgba(244,162,97,.08), transparent 40%),
+                linear-gradient(180deg, #E9EEF5 0%, var(--cream) 35%, #F7F9FC 100%);
             line-height: 1.6;
         }
         a { color: inherit; text-decoration: none; }
@@ -39,7 +39,7 @@
             position: sticky; top: 0; z-index: 40;
             backdrop-filter: blur(12px);
             background: rgba(242,246,248,.92);
-            border-bottom: 1px solid rgba(22,58,74,.12);
+            border-bottom: 1px solid rgba(26,39,68,.12);
         }
         .nav {
             display: flex; align-items: center; justify-content: space-between;
@@ -61,10 +61,10 @@
             transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
         }
         .btn:hover { transform: translateY(-1px); }
-        .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 10px 24px rgba(22,58,74,.25); }
+        .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 10px 24px rgba(26,39,68,.25); }
         .btn-primary:hover { background: var(--primary-dark); }
         .btn-accent { background: var(--accent); color: var(--ink); }
-        .btn-ghost { background: transparent; border: 1.5px solid rgba(13,27,34,.2); }
+        .btn-ghost { background: transparent; border: 1.5px solid rgba(13,21,38,.2); }
         .hero {
             position: relative; min-height: 92vh; display: grid; align-items: end;
             color: #fff; overflow: hidden;
@@ -75,7 +75,7 @@
         }
         .hero-media::after {
             content: ""; position: absolute; inset: 0;
-            background: linear-gradient(180deg, rgba(13,27,34,.28) 0%, rgba(14,40,51,.78) 55%, rgba(14,40,51,.94) 100%);
+            background: linear-gradient(180deg, rgba(13,21,38,.28) 0%, rgba(16,27,51,.78) 55%, rgba(16,27,51,.94) 100%);
         }
         @keyframes drift { from { transform: scale(1.02) translateY(0); } to { transform: scale(1.08) translateY(-1.5%); } }
         .hero-content { position: relative; z-index: 1; padding: 5rem 0 4rem; }
@@ -94,15 +94,15 @@
             font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem);
             margin: 0 0 .75rem; line-height: 1.15; font-weight: 600;
         }
-        .lead { max-width: 52ch; color: rgba(13,27,34,.75); margin-bottom: 2rem; }
+        .lead { max-width: 52ch; color: rgba(13,21,38,.75); margin-bottom: 2rem; }
         .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
         .grid-2 { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.5rem; align-items: center; }
         .service-card img { width: 100%; height: 220px; object-fit: cover; border-radius: .75rem; }
         .service-card h3 { font-family: var(--font-display); font-size: 1.55rem; margin: 1rem 0 .35rem; }
-        .service-card p { margin: 0 0 1rem; color: rgba(13,27,34,.72); }
+        .service-card p { margin: 0 0 1rem; color: rgba(13,21,38,.72); }
         .price { color: var(--copper); font-weight: 600; }
         .panel {
-            background: linear-gradient(145deg, #163A4A, #0E2833 60%, #1A4558);
+            background: linear-gradient(145deg, #1A2744, #101B33 60%, #243B66);
             color: #fff; border-radius: 1.25rem; padding: 2rem; overflow: hidden;
             position: relative;
         }
@@ -137,14 +137,14 @@
         }
         .chat-panel {
             display: none; margin-bottom: .75rem; background: #fff; border-radius: 1rem;
-            box-shadow: 0 18px 40px rgba(13,27,34,.18); overflow: hidden; border: 1px solid rgba(22,58,74,.12);
+            box-shadow: 0 18px 40px rgba(13,21,38,.18); overflow: hidden; border: 1px solid rgba(26,39,68,.12);
         }
         .chat-panel.open { display: block; animation: fadeUp .35s ease; }
         .chat-head { background: var(--primary); color: #fff; padding: .9rem 1rem; font-weight: 600; }
         .chat-body { height: 260px; overflow-y: auto; padding: 1rem; background: var(--mist); }
         .chat-msg { margin-bottom: .75rem; padding: .7rem .85rem; border-radius: .75rem; font-size: .9rem; }
         .chat-msg.bot { background: #fff; }
-        .chat-msg.user { background: #d7e6ec; margin-left: 1.5rem; }
+        .chat-msg.user { background: #dde5f0; margin-left: 1.5rem; }
         .chat-form { display: flex; gap: .4rem; padding: .75rem; border-top: 1px solid rgba(0,0,0,.06); }
         .chat-form input {
             flex: 1; border: 1px solid rgba(0,0,0,.12); border-radius: .55rem; padding: .65rem .75rem;
@@ -152,26 +152,26 @@
         }
         .form-card {
             background: #fff; border-radius: 1rem; padding: 1.5rem;
-            box-shadow: 0 14px 36px rgba(13,27,34,.08); border: 1px solid rgba(22,58,74,.08);
+            box-shadow: 0 14px 36px rgba(13,21,38,.08); border: 1px solid rgba(26,39,68,.08);
         }
         .form-card label { display: block; font-size: .85rem; font-weight: 600; margin-bottom: .35rem; }
         .form-card input, .form-card textarea, .form-card select {
             width: 100%; margin-bottom: 1rem; padding: .75rem .85rem; border-radius: .55rem;
-            border: 1px solid rgba(13,27,34,.15); font-family: var(--font-body);
+            border: 1px solid rgba(13,21,38,.15); font-family: var(--font-body);
         }
         .alert-success {
-            background: #e2eef3; color: #0E2833; padding: .85rem 1rem; border-radius: .55rem; margin-bottom: 1rem;
+            background: #e4ebf5; color: #101B33; padding: .85rem 1rem; border-radius: .55rem; margin-bottom: 1rem;
         }
         .page-hero {
             padding: 4rem 0 2rem;
-            background: radial-gradient(circle at top right, rgba(240,180,41,.16), transparent 45%),
-                        linear-gradient(180deg, #E6EEF2, #F2F6F8);
+            background: radial-gradient(circle at top right, rgba(244,162,97,.16), transparent 45%),
+                        linear-gradient(180deg, #E9EEF5, #F4F7FB);
         }
         .article-body { max-width: 72ch; }
         .article-body h3 { font-family: var(--font-display); font-size: 1.6rem; }
         .kb-group { margin-bottom: 2rem; }
         .kb-list { list-style: none; padding: 0; margin: 0; }
-        .kb-list li { border-bottom: 1px solid rgba(22,58,74,.1); }
+        .kb-list li { border-bottom: 1px solid rgba(26,39,68,.1); }
         .kb-list a { display: block; padding: .9rem 0; font-weight: 500; }
         .kb-list a:hover { color: var(--primary); }
         @media (max-width: 900px) {
@@ -185,14 +185,14 @@
 <body>
     <header class="site-header">
         <div class="container nav">
-            <a class="brand" href="{{ route('home') }}">Bastion <span>Standby</span></a>
+            <a class="brand" href="{{ route('home') }}">Stormvault <span>Energy</span></a>
             <nav class="nav-links">
                 <a href="{{ route('services.index') }}">Services</a>
                 <a href="{{ route('about') }}">About</a>
                 <a href="{{ route('blog.index') }}">Journal</a>
                 <a href="{{ route('kb.index') }}">Knowledge</a>
                 <a href="{{ route('contact') }}">Contact</a>
-                <a class="btn btn-primary" href="{{ route('contact') }}">Free load calc</a>
+                <a class="btn btn-primary" href="{{ route('contact') }}">Free energy consult</a>
             </nav>
         </div>
     </header>
@@ -204,8 +204,8 @@
     <footer class="site-footer">
         <div class="container footer-grid">
             <div>
-                <div class="brand" style="color:#fff">Bastion <span>Standby</span></div>
-                <p style="margin:.75rem 0 0; max-width:36ch">Whole-home standby generators for Columbus homeowners who want automatic backup when the grid fails.</p>
+                <div class="brand" style="color:#fff">Stormvault <span>Energy</span></div>
+                <p style="margin:.75rem 0 0; max-width:36ch">Whole-home battery storage for Tampa Bay homeowners who want silent backup, solar self-consumption, and storm-ready resilience.</p>
             </div>
             <div>
                 <strong>Visit</strong>
@@ -226,9 +226,9 @@
 
     <div class="chat-widget" id="chat-widget">
         <div class="chat-panel" id="chat-panel">
-            <div class="chat-head">Bastion AI Concierge</div>
+            <div class="chat-head">Stormvault AI Concierge</div>
             <div class="chat-body" id="chat-body">
-                <div class="chat-msg bot">Ask about standby vs portable, sizing, fuel (gas/LP), timelines, transfer switches, or pricing ranges for Columbus installs.</div>
+                <div class="chat-msg bot">Ask about battery vs generator, sizing, solar pairing, timelines, backup circuits, or pricing ranges for Tampa installs.</div>
             </div>
             <form class="chat-form" id="chat-form">
                 <input type="text" id="chat-input" placeholder="Ask a question…" required maxlength="2000">
@@ -245,7 +245,7 @@
             const form = document.getElementById('chat-form');
             const input = document.getElementById('chat-input');
             const body = document.getElementById('chat-body');
-            const sessionId = 'bsp-' + Math.random().toString(36).slice(2);
+            const sessionId = 'svc-' + Math.random().toString(36).slice(2);
             toggle?.addEventListener('click', () => panel.classList.toggle('open'));
             const addMsg = (text, who) => {
                 const el = document.createElement('div');

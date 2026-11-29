@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 namespace App\Providers\Filament;
 
@@ -33,9 +33,9 @@ class AdminPanelProvider extends PanelProvider
             ->login()
             ->brandName('Stormvault ERP')
             ->colors([
-                'primary' => Color::hex('#1A2744'),
-                'warning' => Color::hex('#F4A261'),
-                'danger' => Color::hex('#E76F51'),
+                'primary' => Color::hex('#0F2C3A'),
+                'warning' => Color::hex('#3DDC97'),
+                'danger' => Color::hex('#2BB0ED'),
             ])
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\\Filament\\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\\Filament\\Pages')

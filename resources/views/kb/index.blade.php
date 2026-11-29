@@ -6,8 +6,8 @@
 <section class="page-hero">
     <div class="container">
         <div class="section-kicker">Knowledge base</div>
-        <h2>Guides for homeowners & Bastion staff</h2>
-        <p class="lead">Common generator questions, step-by-step install guides, admin manual, and troubleshooting.</p>
+        <h2>Guides for homeowners & Stormvault staff</h2>
+        <p class="lead">Common battery questions, step-by-step install guides, admin manual, and troubleshooting.</p>
     </div>
 </section>
 <section class="section" style="padding-top:1rem">

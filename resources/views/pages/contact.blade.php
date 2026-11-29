@@ -6,7 +6,7 @@
 <section class="page-hero">
     <div class="container">
         <div class="section-kicker">Contact</div>
-        <h2>Book a load calculation</h2>
+        <h2>Book an energy consult</h2>
         <p class="lead">Share panel photos or approximate square footage—we respond within one business day.</p>
     </div>
 </section>
@@ -25,7 +25,7 @@
                 <label for="phone">Phone</label>
                 <input id="phone" name="phone" value="{{ old('phone') }}">
                 <label for="subject">Subject</label>
-                <input id="subject" name="subject" value="{{ old('subject', 'Standby generator estimate') }}">
+                <input id="subject" name="subject" value="{{ old('subject', 'Home battery storage estimate') }}">
                 <label for="message">Message</label>
                 <textarea id="message" name="message" rows="5" required>{{ old('message') }}</textarea>
                 <button class="btn btn-primary" type="submit">Send message</button>
@@ -36,7 +36,7 @@
             <p><strong>Email:</strong> {{ config('brand.email') }}</p>
             <p><strong>Office:</strong> {{ config('brand.address') }}</p>
             <p><strong>Hours:</strong> {{ config('brand.hours') }}</p>
-            <img src="{{ config('brand.images.service_standby') }}" alt="Contact Bastion Standby Power" style="border-radius:1rem;margin-top:1.5rem">
+            <img src="{{ config('brand.images.service_home') }}" alt="Contact Stormvault" style="border-radius:1rem;margin-top:1.5rem">
         </div>
     </div>
 </section>

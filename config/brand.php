@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 return [
     'name' => 'Stormvault Energy Co.',
@@ -10,11 +10,11 @@ return [
     'city' => 'Tampa, FL',
     'hours' => 'Mon–Fri 7:30am–6pm · Sat storm-prep consults',
     'colors' => [
-        'primary' => '#1A2744',
-        'accent' => '#F4A261',
-        'ink' => '#0D1526',
-        'mist' => '#E9EEF5',
-        'charge' => '#E76F51',
+        'primary' => '#0F2C3A',
+        'accent' => '#3DDC97',
+        'ink' => '#0A1620',
+        'mist' => '#E3F0F4',
+        'charge' => '#2BB0ED',
     ],
     'images' => [
         'hero' => 'https://images.unsplash.com/photo-1473341302522-7419d805ecad?auto=format&fit=crop&w=1800&q=80',

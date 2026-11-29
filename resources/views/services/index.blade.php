@@ -6,8 +6,8 @@
 <section class="page-hero">
     <div class="container">
         <div class="section-kicker">Services</div>
-        <h2>Standby installs, transfer switches & service—end to end</h2>
-        <p class="lead">Pick a path—or combine a new generator with panel upgrades and a maintenance plan.</p>
+        <h2>Home batteries, solar pairing, and light commercial storage</h2>
+        <p class="lead">Pick a path—or combine a critical-load panel with a wall battery into one schedule.</p>
     </div>
 </section>
 <section class="section" style="padding-top:1rem">

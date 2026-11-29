@@ -28,11 +28,11 @@ class JobResource extends Resource
             Forms\Components\Select::make('assigned_to')->relationship('assignee', 'name')->searchable(),
             Forms\Components\TextInput::make('title')->required(),
             Forms\Components\Select::make('service_type')->options([
-                'standby_install' => 'Whole-home standby install',
-                'transfer_switch' => 'Transfer switch / panel upgrade',
+                'battery_install' => 'Whole-home battery install',
+                'solar_storage' => 'Solar + storage pairing',
+                'commercial_storage' => 'Light commercial storage',
                 'maintenance' => 'Maintenance / service',
                 'repair' => 'Repair / diagnostics',
-                'fuel_conversion' => 'Fuel conversion (NG/LP)',
             ]),
             Forms\Components\Select::make('status')->options([
                 'lead' => 'Lead',
